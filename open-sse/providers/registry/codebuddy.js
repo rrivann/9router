@@ -103,6 +103,9 @@ export default {
     { id: "glm-5.3-flash", name: "GLM-5.3-Flash", maxInputTokens: 1000000, maxOutputTokens: 128000, creditMultiplier: 0.06, thinking: true, thinkingToggle: "canDisable", effort: "low→max (5 level)", toolCalls: true, strip: ["image", "audio"] },
     { id: "glm-5.3", name: "GLM-5.3", maxInputTokens: 1000000, maxOutputTokens: 128000, creditMultiplier: 0.79, thinking: true, thinkingToggle: "canDisable", effort: "low→max (5 level)", reasoningLevels: ["low", "high", "max"], toolCalls: true, strip: ["image", "audio"] },
     { id: "glm-5.2", name: "GLM-5.2", maxInputTokens: 1000000, maxOutputTokens: 128000, creditMultiplier: 0.79, thinking: true, thinkingToggle: "canDisable", effort: "low→max (5 level)", reasoningLevels: ["low", "high", "max"], toolCalls: true, strip: ["image", "audio"] },
+    // GLM-5.4: vision enabled (image/video/file input per Z.AI docs) — unlike the
+    // older GLM entries above, images are NOT stripped. Thinking cannot be disabled.
+    { id: "glm-5.4", name: "GLM-5.4", maxInputTokens: 1000000, maxOutputTokens: 128000, thinking: true, thinkingToggle: "onlyReasoning", effort: "max", reasoningLevels: ["max"], images: true, toolCalls: true },
 
     // ── Tencent Hunyuan family (text-only, live-verified 2026-09-22) ─
     { id: "hy4-preview-f", name: "Hy4 preview F", maxInputTokens: 1000000, maxOutputTokens: 64000, creditMultiplier: 0, thinking: true, effort: "low→max (5 level)", toolCalls: true, strip: ["image", "audio"] },

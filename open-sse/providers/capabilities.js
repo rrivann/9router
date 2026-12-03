@@ -142,8 +142,11 @@ export const PROVIDER_CAPABILITIES = {
     // GLM-5.2: 1M context. Server-verified: vision=true, thinkingCanDisable=true,
     // maxOutput=48000 (not 131072 — the 131072 was from Zhipuai spec, not CodeBuddy server).
     "glm-5.2":             { vision: true, reasoning: true, thinkingFormat: "openai", thinkingCanDisable: true, contextWindow: 1000000, maxOutput: 48000 },
+    // GLM-5.4: 1M context, 128K output, vision. Thinking cannot be disabled
+    // (Z.AI docs: thinking.type only supports "enabled").
+    "glm-5.4":             { vision: true, reasoning: true, thinkingFormat: "openai", thinkingCanDisable: false, contextWindow: 1000000, maxOutput: 128000 },
     "glm-5.0":             { reasoning: true, thinkingFormat: "openai", contextWindow: 200000, maxOutput: 48000 },
-    "kimi-k3":             { vision: true, reasoning: true, thinkingFormat: "openai", thinkingCanDisable: false, contextWindow: 1000000, maxOutput: 1048576 },
+    "kimi-k3":            { vision: true, reasoning: true, thinkingFormat: "openai", thinkingCanDisable: false, contextWindow: 1000000, maxOutput: 1048576 },
     "kimi-k3.1-pro":       { vision: true, reasoning: true, thinkingFormat: "openai", thinkingCanDisable: false, contextWindow: 1000000, maxOutput: 262144 },
     "kimi-k2.5":           { vision: true, reasoning: true, thinkingFormat: "openai", thinkingCanDisable: false, contextWindow: 164000, maxOutput: 32000 },
     "minimax-m3":          { vision: true, reasoning: true, thinkingFormat: "openai", thinkingCanDisable: false, contextWindow: 512000, maxOutput: 128000 },

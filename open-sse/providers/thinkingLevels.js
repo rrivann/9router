@@ -55,6 +55,8 @@ const PATTERN_THINKING = [
   { provider: "codebuddy-cn", pattern: "kimi-k3.1*",   levels: ["low", "high", "max"] },
   { provider: "codebuddy-cn", pattern: "hy3*",         levels: ["low", "high"] },
   { provider: "codebuddy-cn", pattern: "hy4*",         levels: ["high"] },
+  // codebuddy (Global) glm-5.4: thinking always on; Z.AI docs only publish "max".
+  { provider: "codebuddy",    pattern: "glm-5.4",     levels: ["max"] },
 ];
 
 // Returns valid thinking levels for a model, or null when the model has no reasoning.
