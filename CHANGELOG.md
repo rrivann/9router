@@ -1,3 +1,8 @@
+# v0.5.80 (2026-12-03)
+
+## Features
+- **CodeBuddy Global: `glm-5.4`**: vision (image/video/file input per [Z.AI docs](https://docs.z.ai/guides/llm/glm-5.4)), tool calling, 1M context, 128K max output. Unlike the older GLM entries on CodeBuddy Global, images are **not** stripped. Thinking is always on and cannot be disabled; the only published `reasoning_effort` is `max`, so the level picker exposes just that.
+
 # v0.5.79 (2026-11-03)
 
 ## Features
